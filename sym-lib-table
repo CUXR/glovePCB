@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "XR_Glove")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/XR_Glove.kicad_sym")(options "")(descr "XR haptic glove custom symbols"))
+)
